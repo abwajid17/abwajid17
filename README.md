@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Abdul Wajid 👋</h1>
 
 <p align="center">
-  <b>Aspiring Data Analyst</b> · Economics Graduate, University of Delhi
+  <b>Data Analyst</b> · Economics Graduate, University of Delhi
 </p>
 
 <p align="center">
