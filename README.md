@@ -1,70 +1,56 @@
 <h1 align="center">Hi, I'm Abdul Wajid 👋</h1>
 
 <p align="center">
-  <b>Aspiring Data Analyst</b> · Economics Graduate, University of Delhi
+  <b>Data Analyst</b> | Economics Graduate | Business Analytics Enthusiast
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
   <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
 </p>
 
 ---
 
-## 🙋 A little about me
+## 🙋 About me
 
-I studied Economics at the University of Delhi, and along the way I fell in love with data. I like turning messy numbers into clear answers that help businesses make better decisions.
+I'm an Economics graduate who loves using data to understand how a business is really doing and to help people make better decisions.
 
-Right now, I'm doing an **Advanced Certification in Data Analytics & AI** and building real projects to sharpen my skills. My goal is simple: **start my career as a Data Analyst and grow into Data Science.**
+I'm building my skills in **data analytics, SQL, Excel, Power BI, and Python**. I enjoy exploring datasets, spotting trends, solving business problems, and turning raw data into insights that actually mean something.
 
 ---
 
-## 🛠️ What I work with
+## 🛠️ Skills & tools
 
-| | |
+| Area | What I use |
 |---|---|
-| **Languages** | SQL, Python |
-| **Analysis** | Excel, Pandas, NumPy |
-| **Dashboards** | Power BI |
-| **Database** | MySQL |
-| **Business Analytics** | Sales Analysis, Customer Segmentation, RFM Analysis |
-| **Version Control** | Git, GitHub |
-
----
-
-## 📊 What I'm building
-
-- 💰 **Sales & Profitability Analysis**: where the money comes from, and how discounts affect profit
-- 👥 **Customer Segmentation (RFM)**: grouping customers by how they buy
-- 🛒 **Retail Business Analysis**: product performance, customer behavior, and regional sales
-- 📈 **Power BI Dashboards**: turning data into easy-to-read stories
-
-*More projects coming soon as I keep learning!*
+| 🗄️ **SQL** | MySQL, Joins, CTEs, Subqueries, Window Functions |
+| 📗 **Excel** | Data Cleaning, Pivot Tables, Lookup Functions, Data Analysis |
+| 📊 **Power BI** | Power Query, Data Modeling, DAX, Interactive Dashboards |
+| 🐍 **Python** | Basics, Pandas, NumPy |
+| 💼 **Core skills** | Data Cleaning, EDA, Business Analysis, Data Visualization |
 
 ---
 
 ## 🌱 Currently learning
 
-- Advanced SQL and window functions
-- Power BI and DAX
-- Python for data analysis
-- Business analytics
-- Data visualization and storytelling
+- 🔹 Advanced SQL and business problem-solving
+- 🔹 Power BI and DAX
+- 🔹 Python for data analysis
+- 🔹 Business analytics and data visualization
 
 ---
 
-## 💭 How I think about data
+## 🎯 Career goal
 
-> There's always something useful hiding in data. I just have to ask the right questions.
+To start my career as a **Data Analyst or Business Analyst**, gain real industry experience, and grow step by step into **Data Science**.
 
 ---
 
 ## 🤝 Let's connect
-
-I'm open to opportunities, collaborations, and conversations about data. Feel free to reach out!
 
 <p>
   <a href="https://www.linkedin.com/in/abwajid17/">
@@ -80,4 +66,6 @@ I'm open to opportunities, collaborations, and conversations about data. Feel fr
 
 📧 **ahmadwajid.da@gmail.com**
 
-<p align="center">⭐ Thanks for stopping by! ⭐</p>
+---
+
+<p align="center"><i>Learning, practising, and improving one project at a time.</i> ✨</p>
