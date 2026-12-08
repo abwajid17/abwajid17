@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Abdul Wajid 👋</h1>
 
 <p align="center">
-  <b>Data Analyst</b> · Economics Graduate, University of Delhi
+  <b>Aspiring Data Analyst</b> · Economics Graduate, University of Delhi
 </p>
 
 <p align="center">
@@ -64,6 +64,8 @@ Right now, I'm doing an **Advanced Certification in Data Analytics & AI** and bu
 
 ## 🤝 Let's connect
 
+I'm open to opportunities, collaborations, and conversations about data. Feel free to reach out!
+
 <p>
   <a href="https://www.linkedin.com/in/abwajid17/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
@@ -71,7 +73,11 @@ Right now, I'm doing an **Advanced Certification in Data Analytics & AI** and bu
   <a href="https://github.com/abwajid17">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
+  <a href="mailto:ahmadwajid.da@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
 </p>
 
+📧 **ahmadwajid.da@gmail.com**
+
 <p align="center">⭐ Thanks for stopping by! ⭐</p>
--->
